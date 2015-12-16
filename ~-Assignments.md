@@ -26,3 +26,5 @@ Assignments will be given one of four labels:
 - A **red** label, indicating that your submission did not meet the minimum requirements. Feedback will be provided and we should find time to discuss your submission in person.
 
 After receiving your assessment, I'll reassign the issue to you and you should close it, indicating that you've received the feedback. Note that the issue and all related feedback will still be available once closed.
+
+Like most things, you'll get out what you put in. All else being equal, you should strive for mostly *green* labels, but don't panic if you get an occasional yellow or red (just don't make it a habit or you risk making the remainder of the class unmanageable).
