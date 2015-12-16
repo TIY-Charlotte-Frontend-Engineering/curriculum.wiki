@@ -5,6 +5,8 @@ All assignments will be available in the [curriculum](https://github.com/TIY-Cha
 
 After receiving an assignment you should [create an issue](https://help.github.com/articles/creating-an-issue/) in the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repo that follows the format: `{Day #} -- {Title} -- {YourName}`. For example, my first assignment would be named `1 -- Hello, world -- Luke Segars`. This issue will be used to track progress and provide status updates +  assessments. Add the [Work in progress](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum/labels/Work%20in%20progress) label to your issue and assign the issue to me so that I'm notified.
 
+Some assignments will contain a specific list of tasks; if an assignment has a task list, you should copy it into the body of the issue and update it as you make changes.
+
 Once you've got an issue created, you should immediately [create a branch in your own repo](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches), [create a pull request](https://help.github.com/articles/creating-a-pull-request/) to your own master branch, and provide a link to it in the issue you created. As you make changes to your assignment the pull request will be automatically updated.
 
 ### Working on assignments
