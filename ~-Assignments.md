@@ -5,7 +5,7 @@ All assignments will be available in the [curriculum](https://github.com/TIY-Cha
 
 After receiving an assignment you should [create an issue](https://help.github.com/articles/creating-an-issue/) in the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repo that follows the format: `{Day #} -- {Title} -- {YourName}`. For example, my first assignment would be named `1 -- Hello, world -- Luke Segars`. This issue will be used to track progress and provide status updates +  assessments. Add the [Work in progress](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum/labels/Work%20in%20progress) label to your issue and assign the issue to me so that I'm notified.
 
-Some assignments will contain a specific list of tasks; if an assignment has a task list, you should copy it into the body of the issue and update it as you make changes.
+Some assignments will contain a specific list of tasks; if an assignment has a task list, you should copy it into the body of the issue and update it as you make changes. If it does not, I highly recommend that you create a list of your own.
 
 Once you've got an issue created, you should immediately [create a branch in your own repo](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches), [create a pull request](https://help.github.com/articles/creating-a-pull-request/) to your own master branch, and provide a link to it in the issue you created. As you make changes to your assignment the pull request will be automatically updated.
 
@@ -13,6 +13,8 @@ Once you've got an issue created, you should immediately [create a branch in you
 Once you've created a pull request, any changes that you push to Github on that branch will be reflected in the pull request. You should include concise but meaningful commit messages and comments in committed code so that it's easy for others (including me!) to understand what you're doing and help if you get stuck.
 
 You should push to Github fairly regularly; the basic rule is once you've got a cohesive feature, task, or unit of work done, push it to Github. You don't need to do it every commit but you also shouldn't wait to do one big push right before it's due.
+
+Please update the task list in your issue periodically (ideally when you commit changes that complete a task) so that it's clear how far along you are.
 
 ### Submitting assignments
 All assignments are due at 12:30am before the next day of class; this is so that you won't stay up into the wee hours and damage your own abilities to keep up the next day. For example, an assignment assigned on Tuesday is due at 12:30am Wednesday morning, and an assignment assigned on Thursday is due 12:30am the following Monday.
