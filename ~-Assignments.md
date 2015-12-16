@@ -15,7 +15,14 @@ You should push to Github fairly regularly; the basic rule is once you've got a 
 ### Submitting assignments
 All assignments are due at 12:30am before the next day of class; this is so that you won't stay up into the wee hours and damage your own abilities to keep up the next day. For example, an assignment assigned on Tuesday is due at 12:30am Wednesday morning, and an assignment assigned on Thursday is due 12:30am the following Monday.
 
-To submit an assignment, remove the [Work in progress](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum/labels/Work%20in%20progress) label from an assignment to indicate that you're done with it. **I'll be cloning your repository automatically at exactly 12:30am so please have you latest work pushed at that point.**
+To submit an assignment, remove the [Work in progress](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum/labels/Work%20in%20progress) label from an assignment to indicate that you're done with it. **I'll be cloning your repository automatically at exactly 12:30am regardless of whether they're a WIP so please have you latest work pushed at that point.**
 
 ### Assessments
-Assignments will be given one 
+Assignments will be given one of four labels:
+
+- A **purple** label, the mark of royalty, indicating that you did an exceptional job. Feedback *may* be provided.
+- A **green** label, indicating that your submission meets or exceeds expectations. Feedback *may* be provided.
+- A **yellow** label, indicating that your submission meets the minimum requirements, but suggests that there are concepts that you still need to work on. Feedback will be provided.
+- A **red** label, indicating that your submission did not meet the minimum requirements. Feedback will be provided and we should find time to discuss your submission in person.
+
+After receiving your assessment, I'll reassign the issue to you and you should close it, indicating that you've received the feedback. Note that the issue and all related feedback will still be available once closed.
