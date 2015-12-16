@@ -1,4 +1,4 @@
-**You will receive and submit assignments on Github throughout the course.** This will help you reach mastery with git and also make it easy for both instructors and students to track progress over time. I'd suggest you complete the Github section of the [[new student guide|new-student-guide]] before reading this.
+**You will receive and submit assignments on Github throughout the course.** This will help you reach mastery with git and also make it easy for both instructors and students to track progress over time. I'd suggest you complete the Github section of the [[new student guide|~-new-student-guide]] before reading this.
 
 ### Receiving assignments
 All assignments will be available in the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repository for the day that it was assigned. A description of the assignment and any important information about it will be in a file called `assignment.md`.
