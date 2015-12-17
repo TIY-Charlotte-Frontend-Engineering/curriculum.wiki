@@ -1,4 +1,3 @@
-## Course overview
 This course will introduce you to the core skills and technologies required to be a professional front-end web developer. That includes:
 
 - **Markup and programming languages:** HTML, CSS, and Javascript
