@@ -1,4 +1,4 @@
-It's great to have you on board and I'm excited to work with you over the coming months. This site is your one-stop shop for information before, during, and after the course and will contain everything from class policies to code submissions.
+Welcome to the Iron Yard! It's great to have you on board and I'm excited to work with you over the coming months. This site is your one-stop shop for information before, during, and after the course and will contain everything from class policies to code submissions.
 
 Note that all of this content is evolving, so please ask if something isn't clear.
 
