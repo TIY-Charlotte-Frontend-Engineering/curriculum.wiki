@@ -10,6 +10,8 @@ As your instructor, I would classify success broadly in a few ways.
 Hopefully you'll have your own targets that you'll use to define success, but these are the elements that I find most important (and most fun) about software development.
 
 ## Achieving success
+A few tips to keep in mind:
 
 - **Seek to *understand* things.** Make sure that you understand *why* things work, not only *that* they work. Ask classmates, the internet, your instructor, or another developer. Software development is an incredibly deep rabbit hole and the more you know the better your foundation will be for growth after you leave the Iron Yard.
 - **Be open to constructive criticism.** We'll be conducting code reviews where the objective is for others to point out things you could've done better. Take this as a learning experience; whether others can understand your code is at least as important as whether you can!
+- **You shouldn't understand everything right away.** The pace is intentionally fast and there's a ton of content. Try hard and give it time; you can make it.
