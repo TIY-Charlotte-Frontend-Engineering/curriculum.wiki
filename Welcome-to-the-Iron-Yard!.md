@@ -3,7 +3,7 @@ It's great to have you on board and I'm excited to work with you over the coming
 Note that all of this content is evolving, so please ask if something isn't clear.
 
 ### Prior to class
-Check out the [[new student guide|~-new-student-guide]] for more information on what you can do before class. Note that there is **required prework** listed in the guide that will help soften the ramp-up; it's critical that you complete the pre-work prior to the first day of class. You should also review the [[class policies|~-class-policies]].
+Check out the [[new student guide|~-new-student-guide]] for more information on what you can do before class. Note that there is **required prework** listed in the guide that will help soften the ramp-up; it's critical that you complete this prior to the first day of class. You should also review the [[class policies|~-class-policies]].
 
 If you'd like, you can also learn more about [[how assignments work|~-assignments]], [[Fridays|~-schedule]], and [[final projects|~-final-projects]].
 
