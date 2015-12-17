@@ -7,7 +7,7 @@ Check out the [[new student guide|[-1-]---new-student-guide]] for more informati
 If you'd like, you can also learn more about [[how assignments work|[-5-]-assignments]] and [[what you'll be learning|[-4-]-schedule]].
 
 ### During class
-I'll be tracking attendance [here](https://docs.google.com/spreadsheets/d/1LO8l5Uk_tcZjix6QX7dq6_65YRbUrT21RA6PPHbHOqY/edit#gid=0); information on attendance and tardiness requirements is available on the [[class policies|~-class-policies]] page.
+I'll be tracking attendance [here](https://docs.google.com/spreadsheets/d/1LO8l5Uk_tcZjix6QX7dq6_65YRbUrT21RA6PPHbHOqY/edit#gid=0); information on attendance and tardiness requirements is available on the [[class policies|[-2-]-class-policies]] page.
 
 I'll publish notes and assignments here on Github as well; you can find all of that under the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repository. This will be our primary repository throughout the course.
 
