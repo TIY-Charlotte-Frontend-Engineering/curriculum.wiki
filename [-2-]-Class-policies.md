@@ -23,7 +23,7 @@ Instructors are generally available during the lab hours noted in the daily sche
 Please ask questions, but keep in mind that un-researched questions will be redirected towards research. When you ask a question, be prepared to present the research materials that you've gathered and your thoughts on those materials. Come to your instructors in pairs or groups whenever possible.
 
 ## How will I be evaluated?
-We’re going to treat you like the grown-up you are when it comes to your class commitment. With that said, however, we have a system that ensures that you stay on track. We outline Charlotte's specific evaluation process [[here]].
+We’re going to treat you like the grown-up you are when it comes to your class commitment. With that said, however, we have a system that ensures that you stay on track. We outline Charlotte's specific evaluation process [[here|[-5-]-assignments]].
 
 The Iron Yard uses a Pass/Fail grading system for assignments, and completion of the program is contingent upon a demonstrated proficiency of the curriculum as presented to your instructor.
 
