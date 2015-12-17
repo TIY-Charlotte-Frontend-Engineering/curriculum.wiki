@@ -4,7 +4,7 @@ This course will introduce you to the core skills and technologies required to b
 - **Markup and programming languages:** HTML, CSS, and Javascript
 - **Popular frameworks and libraries:** [jQuery](https://jquery.com/), [lodash](https://lodash.com/), and [AngularJS](https://angularjs.org/)
 - **Architecture and performance considerations:** what factors impact performance and how to design high-performance applications that are pleasant to use. Modularization, abstraction, encapsulation, and other software engineering patterns that lead to maintainable and high-quality code.
-- **Code versioning and collaboration:** Git, Github, and related technologies. Documentation best practices, issue tracking, and keeping track of what needs to be done and who's doing it.
+- **Code versioning and collaboration:** Git, Github, and related technologies. Documentation best practices, issue tracking, and managing what needs to be done and who's doing it.
 - **Quality**: building things that work, and using testing and continuous integration to ensure that they keep working as they evolve.
 
 ## Weekly schedule
