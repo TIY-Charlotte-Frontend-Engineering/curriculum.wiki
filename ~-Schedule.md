@@ -16,9 +16,9 @@ I'll typically be available in person until around 5pm, and will try to be avail
 
 **Fridays** have two goals: dedicated working time for you to chip away at the weekend assignment and catch up on weekly topics, and taking a step back to look at the bigger picture of software development. The exact format is TBD and will likely evolve, but we'll usually have a large block of time for you to work alongside classmates and instructors as well as:
 
-- Presentations from guest speakers who may be from the local industry (corporate, startups, incubators, etc), work with dev tools (Github), or 
-- Deep dive on a powerful tool (gulp, browserify, normalize.css, etc) or important computing topic that will make you a better developer.
-- Q&A with recruiters
+- Presentations from guest speakers who may be from the local industry (corporate, startups, incubators, etc), work with dev tools (Github), or other relevant topics
+- Deep dive on a powerful tool (gulp, browserify, normalize.css, etc) or important computing topic that will make you a better developer
+- Q&A with recruiters on how to put together effective technical resumes, portfolios, etc
 
 Every Friday we'll also celebrate the conclusion of the week with Iron Pints; we'll head downstairs to the new pub in Packard Place and enjoy each others' company with beer on the Iron Yard for those who are interested.
 
