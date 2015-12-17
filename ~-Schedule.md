@@ -2,7 +2,8 @@
 This course will introduce you to the core skills and technologies required to be a professional front-end web developer. That includes:
 
 - **Markup and programming languages:** HTML, CSS, and Javascript
-- **Architecture and performance considerations:** what factors impact performance and how to design high-performance applications that are pleasant to use
+- **Popular frameworks and libraries:** jQuery, lodash, and Angular
+- **Architecture and performance considerations:** what factors impact performance and how to design high-performance applications that are pleasant to use. Modularization, abstraction, encapsulation, and other software engineering patterns that lead to maintainable and high-quality code.
 - **Code versioning and collaboration:** Git, Github, and related technologies. Documentation best practices, issue tracking, and keeping track of what needs to be done and who's doing it.
 - **Quality**: building things that work, and using testing and continuous integration to ensure that they keep working as they evolve.
 
