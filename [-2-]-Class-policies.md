@@ -11,8 +11,9 @@ Please conduct yourself with respect for the others in your class. This should b
 
 *add description*
 
-github: @anyweez
-twitter: @anyweez
+github: [@anyweez](https://github.com/anyweez)
+
+twitter: [@anyweez](https://twitter.com/anyweez)
 
 ### Instructor Office Hours
 
