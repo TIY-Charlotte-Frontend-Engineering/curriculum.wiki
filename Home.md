@@ -4,7 +4,7 @@ Note that all of this content is evolving, so please ask if something isn't clea
 
 ### Prior to class
 Check out the [[new student guide|~-new-student-guide]] for more information on what you can do before class. Note that there is **required prework** listed in the guide that will help soften the ramp-up; it's critical that you complete the prework prior to the first day of class. You should also review the [[class policies|~-class-policies]]. The [Code School Manifesto](http://masondesu.github.io/code-school-manifesto/) outlines our commitments and expectations of you as a student.
-If you'd like, you can also learn more about [[how assignments work|[-5-]---assignments]] and [[what you'll be learning|[-4-]---schedule]].
+If you'd like, you can also learn more about [[how assignments work|[-5-]-assignments]] and [[what you'll be learning|[-4-]-schedule]].
 
 ### During class
 I'll be tracking attendance [here](https://docs.google.com/spreadsheets/d/1LO8l5Uk_tcZjix6QX7dq6_65YRbUrT21RA6PPHbHOqY/edit#gid=0); information on attendance and tardiness requirements is available on the [[class policies|~-class-policies]] page.
