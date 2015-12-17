@@ -8,4 +8,4 @@ I've put together [this short online book](https://tiy-charlotte.gitbooks.io/fro
 ### Teamwork and communication
 You should expect to use other students as a resource and be one yourself. We strongly encourage collaboration in the interest of personal growth, and you should expect to work with many different classmates throughout the three months, both formally and informally.
 
-Once you've been accepted, we'll be adding all Charlotte front-end students to a shared Slack channel that can be used for everyday communication. Introduce yourself and feel free to ask or answer questions related to the prework.
+Once you've been accepted, we'll be adding all Charlotte front-end students to a shared [Slack](https://slack.com/) channel that can be used for everyday communication. Introduce yourself and feel free to ask or answer questions related to the prework.
