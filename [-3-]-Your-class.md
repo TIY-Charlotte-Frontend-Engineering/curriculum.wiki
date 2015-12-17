@@ -7,7 +7,7 @@ As your instructor, I would classify success broadly in a few ways.
 - You're comfortable diving into small, medium, and large development tasks as a member of a team and feel both capable and competent.
 - You're able to convert an idea for a project into an actual thing.
 
-Hopefully you'll have your own targets that you'll use to define success, but these are the elements that I find most important (and most fun) about software development.
+Hopefully you'll have your own targets that you'll use to define success, but these are the elements that I find most important (and fun!) about software development.
 
 ## Achieving success
 A few tips to keep in mind:
