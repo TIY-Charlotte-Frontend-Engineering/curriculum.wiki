@@ -1,2 +1,15 @@
-**This is your class.** You will get from it what you put in.
+**This is your class.** You will get from it what you put into it. You've got access to not only instructors and materials, but also a class full of other students who are committed to the same goal that you are. Let's work together to make the most of it.
 
+## Success
+As your instructor, I would classify success broadly in a few ways.
+
+- You've cultivated [a developer's mindset](http://skillcrush.com/2014/06/26/the-developer-mindset/), which will be helpful while coding and in life more broadly.
+- You're comfortable diving into a medium- to large development task as a member of a team and feel both capable and competent.
+- You're able to convert an idea for a project into an actual thing.
+
+Hopefully you'll have your own targets that you'll use to define success, but these are the elements that I find most important (and most fun) about software development.
+
+## Achieving success
+
+- **Seek to *understand* things.** Make sure that you understand *why* things work, not only *that* they work. Ask classmates, the internet, your instructor, or another developer. Software development is an incredibly deep rabbit hole and the more you know the better your foundation will be for growth after you leave the Iron Yard.
+- **Be open to constructive criticism.** We'll be conducting code reviews where the objective is for others to point out things you could've done better. Take this as a learning experience; whether others can understand your code is at least as important as whether you can!
