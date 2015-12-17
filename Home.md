@@ -14,4 +14,4 @@ I'll be tracking attendance [here](https://docs.google.com/spreadsheets/d/1LO8l5
 I'll publish notes and assignments here on Github as well; you can find all of that under the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repository. This will be our primary repository throughout the course.
 
 ### After class
-All of the assignments, notes, etc can be copied to your machine as git repositories so that you have access to it post-graduation.
+All of the assignments, notes, etc can be copied to your machine as git repositories so that you have access to them post-graduation.
