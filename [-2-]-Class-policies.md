@@ -9,21 +9,21 @@ Please conduct yourself with respect for the others in your class. This should b
 
 ## Your Instructor: Luke Segars ([schedule](https://calendly.com/luke-segars/discuss))
 
-*add description*
+Originally from South Carolina, Luke is returning to the east coast after three years as a product manager at Google in order to find the intersection of his two favorite topics: teaching and building things. He spent a long time in school, earning both his bachelors and masters in computer science, but has also been an avid side project enthusiast since graduating. During grad school he taught a course for budding computer scientists and realized how accessible and fun coding could be for others and has been excited about it ever since. While not at work, Luke can usually be found overcommitting himself to various shenanigans, including but certainly not limited to scuba diving, video games, writing, and improv.
+
+Luke started coding about twelve years ago; despite his formal education, he's mostly taught himself web development and almost always has a side project of some kind going on. He's familiar with a number of different languages, including C, C++, Java, Go, Python, Matlab, and Javascript.
 
 github: [@anyweez](https://github.com/anyweez)
 
 twitter: [@anyweez](https://twitter.com/anyweez)
 
 ### Instructor Office Hours
-
 Instructors are generally available during the lab hours noted in the daily schedule, however responsibilities outside of classroom activities may reduce that availability. During office hours your instructors will be available to help you in person. You may be able to ask questions via Slack outside these times, but there’s no guarantee. If you'd like to schedule a dedicated session with one of your instructors, please use the schedule links provided.
 
 Please ask questions, but keep in mind that un-researched questions will be redirected towards research. When you ask a question, be prepared to present the research materials that you've gathered and your thoughts on those materials. Come to your instructors in pairs or groups whenever possible.
 
 ## How will I be evaluated?
-
-We’re going to treat you like the grown-up you are when it comes to your class commitment. With that said, however, we have a system that ensures that you stay on track.
+We’re going to treat you like the grown-up you are when it comes to your class commitment. With that said, however, we have a system that ensures that you stay on track. We outline Charlotte's specific evaluation process [[here]].
 
 The Iron Yard uses a Pass/Fail grading system for assignments, and completion of the program is contingent upon a demonstrated proficiency of the curriculum as presented to your instructor.
 
