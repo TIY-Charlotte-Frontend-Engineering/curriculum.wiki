@@ -22,6 +22,6 @@ I'll typically be available in person until around 5pm, and will try to be avail
 Every Friday we'll also celebrate the conclusion of the week with Iron Pints; we'll head downstairs to the new pub in Packard Place and enjoy each others' company with beer on the Iron Yard for those who are interested.
 
 ## Final projects
-The final two to three weeks will be dedicated to a final group project; these weeks will be largely unstructured collaboration time. You'll be forming and working in groups to develop something that you'll demo at graduation at Demo Day to potential employers, classmates, etc. You'll have a large amount of freedom in what you choose to build.
+The final two to three weeks will be dedicated to a final group project; these weeks will be largely unstructured collaboration time. You'll be forming and working in groups to develop something that you'll demo at graduation at Demo Day to potential employers, classmates, etc. You'll have a high degree of freedom in what you choose to build.
 
 Expect to use everything you've learned during the class (and likely things you'll have to pick up on your own) for your final project; it'll be the crowning item in your new portfolio so expect to put quite a bit of time into it.
