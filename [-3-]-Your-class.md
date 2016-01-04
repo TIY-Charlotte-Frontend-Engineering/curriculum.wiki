@@ -4,7 +4,7 @@
 As your instructor, I would broadly classify 'success' in a few ways:
 
 - You've cultivated [a developer's mindset](http://skillcrush.com/2014/06/26/the-developer-mindset/), which will be helpful while coding and in life more broadly.
-- You're comfortable diving into small, medium, and large development tasks as a member of a team and feel both capable and competent.
+- You're comfortable diving into small, medium, and large development tasks as a member of a team and feel both capable, confident, and competent.
 - You're able to convert an idea for a project into an actual thing.
 
 Hopefully you'll have your own targets that you'll use to define success, but these are the elements that I find most important (and fun!) about software development.
