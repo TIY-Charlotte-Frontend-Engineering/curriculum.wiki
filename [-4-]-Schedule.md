@@ -21,6 +21,14 @@ I'll typically be available in person until around 5pm, and will try to be avail
 
 Every Friday we'll also celebrate the conclusion of the week with Iron Pints; we'll head downstairs to the new pub in Packard Place and enjoy each others' company with beer on the Iron Yard for those who are interested.
 
+## A day in the life
+Each day will have two primary components: lecture in the morning, and lab after lunch. Lecture will last for three hours (with occasional breaks), will cover a particular topic, and end with an assignment that will help you practice putting that topic into practice. Lab will be mostly open time for you to work on the assignment and put your skills into practice. Lab officially runs until 5pm but you're welcome to stay later if you'd like. You should plan to stay at the Iron Yard until at least 5pm every day.
+
+After lunch each day we'll have a short 'tag-up', or very brief discussion on what everyone's working on, struggling with, etc. Some days (roughly once per week each), we'll also have a few structured exercises above and beyond lab time. Those include:
+- **Design challenges.** The goal is to allow you to practice your HTML + CSS skills implementing a variety of different professional layouts. I'll provide a link to a website that we want to try to redesign and potentially some added context (mobile-only, etc).
+- **Code reviews.** A large part of being a developer is being able to read other code as well writing your own. Code reviews give reviewers the opportunity to read other people's code and provide constructive feedback, and reviewees the opportunity to get a second set of eyes on their work. Code reviews are also a common practice in industry and practicing giving and receiving constructive feedback will make you an asset for your team.
+- **Special topic presentations.** Once a week we'll investigate deeper topics that cover something outside of the "core" curriculum but will make you a better developer in one way or another. Most of them will be technical (learning about a library, computer science topics, etc), but we'll also cover topics like resume and portfolio design.
+
 ## Final projects
 The final two to three weeks will be dedicated to a final group project; these weeks will be largely unstructured collaboration time. You'll be forming and working in groups to develop something that you'll demo at graduation at Demo Day to potential employers, classmates, etc. You'll have a high degree of freedom in what you choose to build.
 
