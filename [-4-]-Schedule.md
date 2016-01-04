@@ -6,7 +6,7 @@ This course will introduce you to the core skills and technologies required to b
 - **Code versioning and collaboration:** Git, Github, and related technologies. Documentation best practices, issue tracking, and managing what needs to be done and who's doing it.
 - **Quality**: building things that work, and using testing and continuous integration to ensure that they keep working as they evolve.
 
-Most importantly, **you will learn how to learn.** The software industry is not known for being stationary and learning new ideas, libraries, and technologies will be a regular part of your life. This skill will be one of your biggest assets so don't shy away from an opportunity to learn.
+Most importantly, **you will learn how to learn.** The software industry is not known for being stationary and learning new ideas, libraries, and technologies will be a regular part of your life. This skill will be one of your biggest assets so don't shy away from an opportunity to learn or become a better learner.
 
 ## Weekly schedule
 **Monday through Thursday** of each week will be intensive classroom and lab days. Every morning I'll post some content in the [curriculum](https://github.com/TIY-Charlotte-Frontend-Engineering/curriculum) repository that will include some notes, an assignment, and potentially some other supplementary materials. You'll have three hours (9am - noon) of instruction, followed by lab time in the afternoon. I'll be around during this time though the primary goal is for you to practice and apply the lessons from the day with provided assignments or project work. 
