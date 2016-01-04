@@ -14,6 +14,6 @@ A few tips to keep in mind:
 
 - **Seek to *understand* things.** Make sure that you understand *why* things work, not only *that* they work. Ask classmates, the internet, your instructor, or another developer. Software development is an incredibly deep rabbit hole and the more you know the better your foundation will be for growth after you leave the Iron Yard.
 - **Be open to constructive criticism.** We'll be conducting code reviews where the objective is for others to point out things you could've done better. Take this as a learning experience; whether others can understand your code is at least as important as whether you can!
-- **You shouldn't understand everything right away.** The pace is intentionally fast and there's a ton of content. Try hard and give it time; you'll make it.
+- **You won't understand everything right away.** The pace is intentionally fast and there's a ton of content. Try hard and give it time; you'll make it.
 - **Respect each other.** Your coworkers (classmates in this case) are your most valuable allies, especially when you're in uncomfortable territory. Be patient and help others with their questions and they'll do the same for you.
 - **Writing code requires a tremendous degree of precision.** This will take some time to feel natural but will become easier with practice.
