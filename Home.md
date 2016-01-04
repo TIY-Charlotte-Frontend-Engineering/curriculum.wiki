@@ -1,6 +1,6 @@
 Welcome to the Iron Yard! It's great to have you on board and I'm excited to work with you over the coming months. This site is your one-stop shop for information before, during, and after the course and will contain everything from class policies to code submissions.
 
-Note that all of this content is evolving, so please ask if something isn't clear.
+All of this content is evolving, so please ask if something isn't clear.
 
 ### Prior to class
 Check out the [[new student guide|[-1-]---new-student-guide]] for more information on what you can do before class. Note that there is **required prework** listed in the guide that will help soften the ramp-up; it's critical that you complete the prework prior to the first day of class. You should also review the [[class policies|[-2-]-class-policies]]. The [Code School Manifesto](http://masondesu.github.io/code-school-manifesto/) outlines our commitments and expectations of you as a student.
