@@ -1,7 +1,7 @@
 **This is your class.** You will get from it what you put into it. You've got access to not only instructors and materials, but also a class full of other students who are committed to the same goal that you are. Let's work together to make the most of it.
 
 ## Success
-As your instructor, I would classify success broadly in a few ways.
+As your instructor, I would broadly classify 'success' in a few ways:
 
 - You've cultivated [a developer's mindset](http://skillcrush.com/2014/06/26/the-developer-mindset/), which will be helpful while coding and in life more broadly.
 - You're comfortable diving into small, medium, and large development tasks as a member of a team and feel both capable and competent.
