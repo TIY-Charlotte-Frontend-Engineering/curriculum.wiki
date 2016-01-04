@@ -16,4 +16,4 @@ A few tips to keep in mind:
 - **Be open to constructive criticism.** We'll be conducting code reviews where the objective is for others to point out things you could've done better. Take this as a learning experience; whether others can understand your code is at least as important as whether you can!
 - **You won't understand everything right away.** The pace is intentionally fast and there's a ton of content. Try hard and give it time; you'll make it.
 - **Respect each other.** Your coworkers (classmates in this case) are your most valuable allies, especially when you're in uncomfortable territory. Be patient and help others with their questions and they'll do the same for you.
-- **Writing code requires a tremendous degree of precision.** This will take some time to feel natural but will become easier with practice.
+- **Writing code requires a tremendous degree of precision.** Our normal forms of communicating ideas (speech, writing, etc) require us to be far less specific. The level of detail we use when 'communicating' with computers will take some time to feel natural but will become easier with practice.
