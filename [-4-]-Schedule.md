@@ -29,6 +29,9 @@ After lunch each day we'll have a short 'tag-up', or very brief discussion on wh
 - **Code reviews.** A large part of being a developer is being able to read other code as well writing your own. Code reviews give reviewers the opportunity to read other people's code and provide constructive feedback, and reviewees get a second set of eyes on their work. Code reviews are also a common practice in industry and practicing giving and receiving constructive feedback will make you an asset for your team.
 - **Special topic presentations.** Once a week we'll investigate deeper topics that cover something outside of the "core" curriculum but will make you a better developer in one way or another. Most of them will be technical (learning about a library, computer science topics, etc), but we'll also cover topics like resume and portfolio design.
 
+## Lecture topics
+You can find the most up-to-date list of lecture topics [here](https://docs.google.com/spreadsheets/d/1Qz4jEPxLYkjM76DNWeeRsG8NSQKyrFvOPYEflwTKZqQ/edit). Note that slip room is built-in at several points and the exact timing of when we cover a particular topic is TBD; if we need to move more slowly through a harder topic then we can do that. The overall set of topics and general ordering should paint a reliable picture of what we'll be covering throughout the course.
+
 ## Final projects
 The final two to three weeks will be dedicated to a final group project; these weeks will be largely unstructured collaboration time. You'll be forming and working in groups to develop something that you'll demo at graduation at Demo Day to potential employers, classmates, etc. You'll have a high degree of freedom in what you choose to build.
 
